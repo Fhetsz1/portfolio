@@ -34,7 +34,7 @@
 
     const endpoint = ((window.CONFIG && window.CONFIG.endpointUrl) || "").trim();
     if (!endpoint || endpoint.includes("YOUR_WORKER_URL_HERE")) {
-      setStatus("Reviews aren't set up yet — add your endpoint URL in config.js.", "error");
+      setStatus("Reviews aren't set up yet.", "error");
       return;
     }
 
