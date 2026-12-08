@@ -1,3 +1,3 @@
 window.CONFIG = {
-  endpointUrl: "https://fhetsz1.github.io/portfolio/reviews.html",
+  endpointUrl: "https://purple-sound-98e0.fatihxbox1221.workers.dev",
 };
